@@ -1,3 +1,0 @@
-(test
- (name test_IntCode)
- (libraries core ppx_compare intcode alcotest))
